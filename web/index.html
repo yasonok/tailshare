@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TailShare</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>TailShare</h1>
+  <p id="status">Loading...</p>
+</header>
+
+<main>
+  <section id="devices-panel">
+    <h2>Devices</h2>
+    <ul id="devices"></ul>
+  </section>
+
+  <section id="files-panel">
+    <h2>Files</h2>
+    <form id="upload-form">
+      <input type="file" id="file-input" multiple>
+      <button type="submit">Send</button>
+    </form>
+    <ul id="files"></ul>
+  </section>
+
+  <section id="events-panel">
+    <h2>Recent transfers</h2>
+    <ul id="events"></ul>
+  </section>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
