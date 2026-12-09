@@ -1,0 +1,15 @@
+{
+  "listen_host": "127.0.0.1",
+  "listen_port": 8080,
+  "auth_token": "",
+  "share_root": "~/.tailshare/files",
+  "received_folder_name": "received",
+  "shared_folder_name": "shared",
+  "staging_folder_name": "staging",
+  "data_dir": "~/.tailshare/data",
+  "log_dir": "~/.tailshare/logs",
+  "device_names": {},
+  "push_to_other_devices": true,
+  "tailscale_exe": "tailscale",
+  "event_log_max": 1000
+}

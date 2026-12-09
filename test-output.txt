@@ -1,0 +1,43 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /workspace/oss-upload/_pytest-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/oss-upload/tailshare
+collecting ... collected 35 items
+
+tests/test_tailshare.py::test_devices_are_parsed_from_the_status_document PASSED [  2%]
+tests/test_tailshare.py::test_devices_of_other_accounts_are_ignored PASSED [  5%]
+tests/test_tailshare.py::test_device_by_ip_finds_the_owner PASSED        [  8%]
+tests/test_tailshare.py::test_safe_name_removes_directories_and_bad_characters PASSED [ 11%]
+tests/test_tailshare.py::test_reserve_unique_never_overwrites_an_existing_file PASSED [ 14%]
+tests/test_tailshare.py::test_file_ids_round_trip_and_reject_traversal PASSED [ 17%]
+tests/test_tailshare.py::test_sidecar_keeps_other_records_intact PASSED  [ 20%]
+tests/test_tailshare.py::test_multipart_parser_splits_fields_and_files PASSED [ 22%]
+tests/test_tailshare.py::test_match_device_finds_an_exact_id_and_reports_ambiguity PASSED [ 25%]
+tests/test_tailshare.py::test_deliver_puts_the_file_in_the_target_folder_and_records_it PASSED [ 28%]
+tests/test_tailshare.py::test_server_lists_devices PASSED                [ 31%]
+tests/test_tailshare.py::test_upload_then_download_round_trip PASSED     [ 34%]
+tests/test_tailshare.py::test_upload_without_a_target_is_rejected PASSED [ 37%]
+tests/test_tailshare.py::test_download_rejects_a_path_traversal_id PASSED [ 40%]
+tests/test_tailshare.py::test_download_of_an_unknown_id_is_404 PASSED    [ 42%]
+tests/test_tailshare.py::test_health_endpoint PASSED                     [ 45%]
+tests/test_tailshare.py::test_receiver_records_new_files_in_the_received_folder PASSED [ 48%]
+tests/test_tailshare.py::test_an_empty_status_document_gives_no_devices PASSED [ 51%]
+tests/test_tailshare.py::test_safe_name_handles_dots_hidden_and_very_long_names PASSED [ 54%]
+tests/test_tailshare.py::test_multipart_without_a_boundary_is_rejected PASSED [ 57%]
+tests/test_tailshare.py::test_multipart_with_an_empty_body_has_no_parts PASSED [ 60%]
+tests/test_tailshare.py::test_a_corrupt_sidecar_reads_as_empty PASSED    [ 62%]
+tests/test_tailshare.py::test_a_missing_config_file_falls_back_to_the_defaults PASSED [ 65%]
+tests/test_tailshare.py::test_environment_variables_override_the_config_file PASSED [ 68%]
+tests/test_tailshare.py::test_match_device_with_an_empty_query_matches_nothing PASSED [ 71%]
+tests/test_tailshare.py::test_cli_send_reports_a_missing_file PASSED     [ 74%]
+tests/test_tailshare.py::test_cli_send_to_an_unknown_device_fails PASSED [ 77%]
+tests/test_tailshare.py::test_upload_without_a_file_is_rejected PASSED   [ 80%]
+tests/test_tailshare.py::test_upload_that_is_not_multipart_is_rejected PASSED [ 82%]
+tests/test_tailshare.py::test_upload_to_an_unknown_device_is_rejected PASSED [ 85%]
+tests/test_tailshare.py::test_an_unknown_route_is_404 PASSED             [ 88%]
+tests/test_tailshare.py::test_static_files_cannot_escape_the_web_folder PASSED [ 91%]
+tests/test_tailshare.py::test_a_configured_token_is_required PASSED      [ 94%]
+tests/test_tailshare.py::test_receiver_ignores_a_missing_folder PASSED   [ 97%]
+tests/test_tailshare.py::test_receiver_waits_for_a_file_that_is_still_being_written PASSED [100%]
+
+============================== 35 passed in 5.65s ==============================
