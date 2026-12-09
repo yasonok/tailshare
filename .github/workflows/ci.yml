@@ -42,17 +42,3 @@ jobs:
         run: ./gitleaks git . --redact --no-banner --verbose
       - name: Scan the working tree
         run: ./gitleaks dir . --redact --no-banner --verbose
-
-
-
-
-
-
-
-
-
-
-
-
-
-
